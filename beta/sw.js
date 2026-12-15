@@ -5,7 +5,7 @@ const CACHE = 'santiye-defteri-v2';
 // Yayın derlemesi bu listeyi o sürümün bütün dosyalarıyla doldurur. Yeni sürüm kurulurken hepsi
 // önceden indirilir; eski önbellek ancak yenisi tamamlanınca silinir. (Önceden yalnız sayfa iskeleti
 // kaydediliyordu; güncellemeden sonra kod dosyaları önbellekte olmadığı için internetsiz açılmıyordu.)
-const FILES = ["./","./a4-N7ZKKKXJ.js","./apple-touch-icon.png","./carlito-bold.woff","./carlito-regular.woff","./chunk-47GG4BII.js","./chunk-5M5O4V5L.js","./chunk-NNQP3WDY.js","./chunk-RZTDWM3X.js","./chunk-SHKB6BSK.js","./chunk-WCIIC3BJ.js","./icon-192.png","./icon-512.png","./icon-maskable.png","./idb-KFZNEITO.js","./inter-400.woff","./inter-500.woff","./inter-600.woff","./inter-700.woff","./inter-800.woff","./inter-900.woff","./logo.png","./main-EL6U4H3R.css","./main-HNR36I6F.js","./manifest.webmanifest","./pdf-EFFOHX2V.js","./pdf.worker-6.2.108.min.mjs","./push-GPHCKBBQ.js","./reportPdf-ZUIZ4P64.js","./tinos-bold.woff","./tutanak-fonts-LICENSE.txt"];
+const FILES = ["./","./a4-N7ZKKKXJ.js","./apple-touch-icon.png","./carlito-bold.woff","./carlito-regular.woff","./chunk-5M5O4V5L.js","./chunk-KBFOPVKU.js","./chunk-KVGHM67B.js","./chunk-NNQP3WDY.js","./chunk-VZ4QKFWX.js","./chunk-WCIIC3BJ.js","./icon-192.png","./icon-512.png","./icon-maskable.png","./idb-KFZNEITO.js","./inter-400.woff","./inter-500.woff","./inter-600.woff","./inter-700.woff","./inter-800.woff","./inter-900.woff","./logo.png","./main-GANL5QJN.js","./main-LR2ZX6SY.css","./manifest.webmanifest","./pdf-EFFOHX2V.js","./pdf.worker-6.2.108.min.mjs","./push-EA525L4K.js","./reportPdf-O2RUCOPT.js","./tinos-bold.woff","./tutanak-fonts-LICENSE.txt"];
 
 self.addEventListener('install', (e) => {
   e.waitUntil((async () => {
