@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>56 Daire · 4D simülasyon (tanıtım turu)</title>
+<title>Dursun Can Blokları · 4D simülasyon (tanıtım turu)</title>
 <style>
   html, body { margin: 0; height: 100%; background: #111; font: 14px/1.3 system-ui, -apple-system, "Segoe UI", sans-serif; }
   body { display: flex; flex-direction: column; }
@@ -25,10 +25,10 @@
 <body>
 <header>
   <div class="baslik">
-    <b>56 Daire <span>· tanıtım turu</span></b>
+    <b>Dursun Can Blokları <span>· tanıtım turu</span></b>
     <select id="sec" aria-label="Şantiye seç">
       <option value="../28-daire/">28 Daire</option>
-      <option value="" selected>56 Daire</option>
+      <option value="" selected>Dursun Can Blokları</option>
     </select>
   </div>
   <!-- Müşteriye gönder: yalnız bu (uygulamadan açılan) sayfada. Numara hiçbir yere kaydedilmez; gönderme tuşuna WhatsApp'ta sen basarsın. -->
@@ -38,8 +38,8 @@
   </form>
   <p id="uyari" class="uyari" role="status" aria-live="polite"></p>
 </header>
-<!-- 56 Daire için gün gün iş programı yok; bu giriş yayındaki tanıtım turunu açar (tur ayrı depoda). -->
-<iframe id="tur" title="56 Daire tanıtım turu" allow="fullscreen; accelerometer; gyroscope" allowfullscreen></iframe>
+<!-- Dursun Can Blokları (eski adı 56 Daire) için gün gün iş programı yok; bu giriş yayındaki tanıtım turunu açar (tur ayrı depoda). -->
+<iframe id="tur" title="Dursun Can Blokları tanıtım turu" allow="fullscreen; accelerometer; gyroscope" allowfullscreen></iframe>
 <script type="module">
   import { numaraCevir, whatsappAdresi, TUR_ADRESI } from './numara.js';
   document.getElementById('tur').src = TUR_ADRESI;

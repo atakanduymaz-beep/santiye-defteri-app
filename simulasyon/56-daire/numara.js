@@ -21,5 +21,5 @@ export function numaraCevir(girdi) {
 }
 
 export const TUR_ADRESI = 'https://atakanduymaz-beep.github.io/56-daire-tur/';
-export const MESAJ = `Merhaba, 56 Daire projemizin sanal turunu sizinle paylaşmak isterim. Daireleri ve siteyi bu bağlantıdan gezebilirsiniz: ${TUR_ADRESI}`;
+export const MESAJ = `Merhaba, Dursun Can Blokları projemizin sanal turunu sizinle paylaşmak isterim. Daireleri ve siteyi bu bağlantıdan gezebilirsiniz: ${TUR_ADRESI}`;
 export const whatsappAdresi = (numara, mesaj = MESAJ) => `https://wa.me/${numara}?text=${encodeURIComponent(mesaj)}`;
